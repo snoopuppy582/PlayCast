@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local project artifacts
+*.log
+*.sqlite
+*.db
+.venv/
+.python-version
+uv.lock
+all_data.json
+
+# Editor directories
+.vscode/
+.idea/
